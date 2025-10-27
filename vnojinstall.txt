@@ -142,5 +142,17 @@ echo DONE
 
 
 
-
-VwqTuG8W5W8cywrzszAyghfV7TODJmRNcJ0qzUic8q0rQbYPEzDJH+foDWB89NTFNajmcJAik6d8xL7waNnS3SHCTKOhUAeZc0Ep
+sudo docker run   --name bbb   --network="host"   -v /home/rree/web/OJ/dmoj/problems:/problems   -v /home/rree/server/judge-server:/judge   --cap-add=SYS_PTRACE   -d   --restart=always   vnoj/judge-tiervnoj:latest   run -p 9999 -c /problems/aaa.yml localhost -A 0.0.0.0 -a 12313 && sudo docker exec bbb sh -c '
+ver=$(g++ -dumpversion 2>/dev/null)
+if [ -z "$ver" ]; then ver=$(ls /usr/include/c++ | head -n1 2>/dev/null); fi
+mkdir -p /root/header-backup
+for h in algorithm unordered_map unordered_set unordered_multimap unordered_multiset queue stack list forward_list map set multimap multiset numeric; do
+  for p in "/usr/include/c++/$ver/$h" "/usr/include/c++/$ver/$h.h" "/usr/include/c++/$ver/bits/$h.h"; do
+    if [ -e "$p" ]; then
+      cp -av "$p" /root/header-backup/ 2>/dev/null || true
+      rm -vf "$p"
+    fi
+  done
+done
+echo DONE
+'
