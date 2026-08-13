@@ -130,6 +130,10 @@ class Command(BaseCommand):
                             # profile = Profile.objects.get(user = user) // ???
 
                         else:
+                            user_email = User.objects.filter(email = email).first()
+                            if user_admin is not None:
+                                user_email.email = ""
+                                print(user_email.username + " remove email!")
                             add_user(username, fullname, email, password)
                             writer.writerow({
                                 'username': username,

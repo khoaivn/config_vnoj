@@ -95,11 +95,6 @@ class Command(BaseCommand):
                     username_admin = "dungpt"
 
                     row = 5
-		    # while not str(data[row][0]).startswith("Tên học phần"):
-                    #    row += 1
-                    
-                    # while (str(data[row][0]) != "name"):
-                    #     row += 1
                     ten_mon = str(data[row][0]).split(":")[1].strip()
                     print(ten_mon)
                     row = 7
