@@ -1,0 +1,51 @@
+﻿BỘ GIÁO DỤC VÀ ĐÀO TẠO,Unnamed: 1,Unnamed: 2,Unnamed: 3,CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM,Unnamed: 5,Unnamed: 6,Unnamed: 7,Unnamed: 8,Unnamed: 9
+TRƯỜNG ĐẠI HỌC PHENIKAA,,,,Độc lập - Tự do - Hạnh phúc,,,,,
+,,,,,,,,,
+Danh sách sinh viên lớp học phần,,,,,,,,,
+Cấu trúc dữ liệu và thuật toán-1-1-26(N01.TH2),,,,,,,,,
+Học phần: Cấu trúc dữ liệu và thuật toán,,,,,,,,,
+Thời gian học :,,,,,,,,,
+,"Thứ(tiết) 5(10 -> 12) tại A6-101.102 (PC),A6-103 (PC)",,"Thứ(tiết) 2(10 -> 12);7(4 -> 6) tại A6-101.102 (PC),A6-103 (PC)",,,,,,
+,31/08/2026 - 11/10/2026,,12/10/2026 - 25/10/2026,,,,,,
+STT,Lớp quản lý,Mã sinh viên,Họ đệm,Tên,Ngày sinh,Số điện thoại ,Email,Ghi chú,Kiểu học
+1,K17-KTCĐT_3,23011965,Nguyễn Hoàng,Anh,22/10/2005,0912276175,23011965@st.phenikaa-uni.edu.vn,,Học lại
+2,K17-CNTTVJ_1,23010661,Phạm Gia,Bách,19/12/2005,0379063988,23010661@st.phenikaa-uni.edu.vn,,Học lại
+3,K17-CNTT_7,23010649,Chu Mạnh,Cường,21/11/2005,0366627468,23010649@st.phenikaa-uni.edu.vn,,Học lại
+4,K17-CNTT_6,23010551,Nguyễn Việt,Cường,05/09/2005,0978107205,23010551@st.phenikaa-uni.edu.vn,,Học lại
+5,K17-CNTT_8,23010747,Phạm Kiên,Cường,15/02/2005,0789381820,23010747@st.phenikaa-uni.edu.vn,,Học lại
+6,K17-KHMT(AI&KHDL)_1,23017311,Trần Minh,Cường,03/01/2005,0348073705,23017311@st.phenikaa-uni.edu.vn,,Học lại
+7,K15-ĐTVT2,21013342,Trần Tiến,Dũng,16/10/2003,0345881203,21013342@st.phenikaa-uni.edu.vn,,Học lại
+8,K17-ĐTVT_2,23011816,Vũ Minh,Dũng,29/06/2005,0396820119,23011816@st.phenikaa-uni.edu.vn,,Học đi
+9,ICT1.24105.3,24100555,Nguyễn Văn,Duy,02/04/2006,0983403102,24100555@st.phenikaa-uni.edu.vn,,Học đi
+10,ICT1.24105.1,24100052,Dương Bá,Đạt,10/12/2006,0862313927,24100052@st.phenikaa-uni.edu.vn,,Học đi
+11,K16-ĐTVT_1,22010717,Nguyễn Đắc,Đạt,28/07/2004,0836580437,22010717@st.phenikaa-uni.edu.vn,,Học đi
+12,K17-CNTT_9,23010889,Phạm Tuấn,Đạt,13/08/2005,0787161011,23010889@st.phenikaa-uni.edu.vn,,Học lại
+13,K17-CNTT_1,23010009,Phạm Ngọc,Đức,10/10/2005,0333329267,23010009@st.phenikaa-uni.edu.vn,,Học lại
+14,K17-CNTT_8,23010794,Lê Hoàng,Hải,06/12/2005,0365128823,23010794@st.phenikaa-uni.edu.vn,,Học lại
+15,K17-CNTTVJ_1,23017261,Nguyễn Văn,Hải,12/03/2005,0327745017,23017261@st.phenikaa-uni.edu.vn,,Học lại
+16,K17-CNTT_8,23010734,Bùi Việt,Hùng,07/09/2005,0376745603,23010734@st.phenikaa-uni.edu.vn,,Học đi
+17,K17-CNTT_3,23010265,Dương Đức,Hùng,29/12/2005,0932123005,23010265@st.phenikaa-uni.edu.vn,,Học lại
+18,K17-CNTTVJ_1,23010893,Phạm Đức,Hùng,16/11/2005,0332841519,23010893@st.phenikaa-uni.edu.vn,,Học đi
+19,K17-CNTT_4,23010317,Bùi Quang,Huy,22/09/2005,0337689805,23010317@st.phenikaa-uni.edu.vn,,Học lại
+20,K17-CNTT_9,23012825,Vũ Hải,Khoa,03/05/2005,0984636905,23012825@st.phenikaa-uni.edu.vn,,Học đi
+21,K17-CNTT_7,23010686,Tạ Thu Hương,Linh,29/03/2005,0326645240,23010686@st.phenikaa-uni.edu.vn,,Học lại
+22,K16-AI&RB,22010704,Nguyễn Ngọc,Minh,28/10/2004,0325512242,22010704@st.phenikaa-uni.edu.vn,,Học lại
+23,K17-ĐTVT_2,23011639,Nguyễn Văn,Nam,03/01/2005,0985629954,23011639@st.phenikaa-uni.edu.vn,,Học lại
+24,K17-CNTT_8,23010716,Đào Minh,Nghĩa,15/10/2005,0974314066,23010716@st.phenikaa-uni.edu.vn,,Học đi
+25,K17-KHMT(AI&KHDL)_1,23010151,Nguyễn Thị Thảo,Nguyên,19/07/2005,0865225563,23010151@st.phenikaa-uni.edu.vn,,Học lại
+26,K17-CNTT_1,23010021,Hoàng Xuân,Phong,29/12/2005,0915342568,23010021@st.phenikaa-uni.edu.vn,,Học lại
+27,K17-CNTTVJ_1,23010324,Nguyễn Anh,Quân,28/09/2005,0329840289,23010324@st.phenikaa-uni.edu.vn,,Học lại
+28,K16-AI&RB,22011082,Nguyễn Vũ Minh,Quân,09/08/2004,0969243079,22011082@st.phenikaa-uni.edu.vn,,Học lại
+29,K17-CNTT_6,23010555,Chu Trung,Quốc,09/04/2005,0349280459,23010555@st.phenikaa-uni.edu.vn,,Học lại
+30,K17-CNTTVJ_1,23017298,Vũ Thế,Quyến,25/08/2005,0332828724,23017298@st.phenikaa-uni.edu.vn,,Học đi
+31,K17-CNTT_9,23010883,Phạm Hồng,Sơn,18/12/2005,0329328119,23010883@st.phenikaa-uni.edu.vn,,Học đi
+32,K17-KHMT(AI&KHDL)_1,23017129,Trần Hữu,Sơn,26/11/2005,0389454457,23017129@st.phenikaa-uni.edu.vn,,Học lại
+33,K17-ĐTVT_1,23010578,Vũ Văn,Tài,25/10/2004,0345505197,23010578@st.phenikaa-uni.edu.vn,,Học đi
+34,K17-CNTT_9,23010833,Nguyễn Văn,Thành,30/10/2005,0362660805,23010833@st.phenikaa-uni.edu.vn,,Học đi
+35,K16-AI&RB,22011077,Hoàng Thị,Thảo,06/10/2004,0867682931,22011077@st.phenikaa-uni.edu.vn,,Học lại
+36,K16-AI&RB,22010846,Lê Thị,Thúy,08/03/2004,0354280063,22010846@st.phenikaa-uni.edu.vn,,Học lại
+37,K17-CNTT_4,23010308,Nguyễn Thị,Thương,03/02/2005,0399603586,23010308@st.phenikaa-uni.edu.vn,,Học lại
+38,K17-ĐTVT_2,23011823,Lê Văn,Tiến,29/09/2004,0398560805,23011823@st.phenikaa-uni.edu.vn,,Học lại
+39,K17-CNTT_9,23016415,Hoàng Việt,Tiệp,05/06/2005,0964621506,23016415@st.phenikaa-uni.edu.vn,,Học đi
+40,K17-ĐTVT_1,23011185,Nguyễn Quốc,Toản,23/01/2005,0915692078,23011185@st.phenikaa-uni.edu.vn,,Học lại
+41,K17-CNTT_2,23010192,Phạm Ngọc,Vũ,10/02/2005,0334185123,23010192@st.phenikaa-uni.edu.vn,,Học lại

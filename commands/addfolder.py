@@ -134,7 +134,7 @@ class Command(BaseCommand):
                             if user_email is not None:
                                 user_email.email = ""
                                 print(user_email.username + " remove email!")
-                            user_email.save()
+                                user_email.save()
                             add_user(username, fullname, email, password)
                             writer.writerow({
                                 'username': username,
