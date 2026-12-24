@@ -32,8 +32,8 @@ class Command(BaseCommand):
         parser.add_argument('output', help='where to store output csv file')
 
     def handle(self, *args, **options):
-        fin = open(options['input'], 'r')
-        fout = open(options['output'], 'w', newline='')
+        fin = open(options['input'], 'r', encoding='utf-8-sig')
+        fout = open(options['output'], 'w', newline='', encoding='utf-8-sig')
 
         reader = csv.DictReader(fin)
         writer = csv.DictWriter(fout, fieldnames=['username', 'fullname', 'password'])
@@ -41,6 +41,8 @@ class Command(BaseCommand):
 
         for row in reader:
             username = row['username']
+            if not username.strip():
+                continue
             fullname = row['fullname']
             email = row['email']
             user = User.objects.filter(username=username).first()
