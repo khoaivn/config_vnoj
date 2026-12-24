@@ -19,7 +19,7 @@ def add_user(username, fullname, email, password):
     usr.set_password(password)
     usr.save()
 
-    profile = Profile(user=usr)
+    profile = Profile(user=usr, is_official_account=True)
     profile.language = Language.objects.get(key=settings.DEFAULT_USER_LANGUAGE)
     profile.save()
 
@@ -45,9 +45,19 @@ class Command(BaseCommand):
             email = row['email']
             user = User.objects.filter(username=username).first()
             if user is not None:
+                update_fields = []
+                if user.first_name != fullname:
+                    user.first_name = fullname
+                    update_fields.append('first_name')
                 if not user.email and email:
                     user.email = email
-                    user.save(update_fields=['email'])
+                    update_fields.append('email')
+                if update_fields:
+                    user.save(update_fields=update_fields)
+                profile, _ = Profile.objects.get_or_create(user=user, defaults={'is_official_account': True})
+                if not profile.is_official_account:
+                    profile.is_official_account = True
+                    profile.save(update_fields=['is_official_account'])
                 continue
 
             password = generate_password()
