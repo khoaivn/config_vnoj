@@ -43,6 +43,13 @@ class Command(BaseCommand):
             username = row['username']
             fullname = row['fullname']
             email = row['email']
+            user = User.objects.filter(username=username).first()
+            if user is not None:
+                if not user.email and email:
+                    user.email = email
+                    user.save(update_fields=['email'])
+                continue
+
             password = generate_password()
 
             add_user(username, fullname, email, password)
